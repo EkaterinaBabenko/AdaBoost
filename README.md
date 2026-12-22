@@ -24,6 +24,7 @@ The objective of this project is threefold:
 ## Team
 
 This project was completed as a group exercise for our Machine Learning course.
+Julien Notarangelo - Ela Xiong - Ekaterina Babenko
 
 ## References
 
